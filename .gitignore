@@ -1,0 +1,11 @@
+# Biyoinformatik Ham Veriler ve Çıktılar
+*.fastq
+*.fastq.gz
+*.fasta
+*.bam
+*.bai
+*.sam
+
+# Büyük boyutlu klasörler
+1_raw_data/
+3_alignments/

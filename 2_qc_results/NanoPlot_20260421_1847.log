@@ -1,0 +1,222 @@
+2026-04-21 18:47:37,728 NanoPlot 1.46.2 started with arguments Namespace(threads=4, verbose=False, store=False, raw=False, huge=False, outdir='2_qc_results/', no_static=False, prefix='', tsv_stats=False, only_report=False, info_in_report=False, maxlength=None, minlength=None, drop_outliers=False, downsample=None, loglength=False, percentqual=False, alength=False, minqual=None, runtime_until=None, readtype='1D', barcoded=False, no_supplementary=False, color='#4CB391', colormap='Greens', format=['png'], plots=['hex', 'dot'], legacy=None, listcolors=False, listcolormaps=False, no_N50=False, N50=False, title=None, font_scale=1, dpi=300, hide_stats=False, fastq=['1_raw_data/ornek_veri.fastq.gz'], fasta=None, fastq_rich=None, fastq_minimal=None, summary=None, bam=None, ubam=None, cram=None, pickle=None, feather=None, path='2_qc_results/')
+2026-04-21 18:47:37,728 Python version is: 3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:09:02) [GCC 11.2.0]
+2026-04-21 18:47:37,750 Nanoget: Starting to collect statistics from plain fastq file.
+2026-04-21 18:47:37,750 Nanoget: Decompressing gzipped fastq 1_raw_data/ornek_veri.fastq.gz
+2026-04-21 18:47:53,725 Reduced DataFrame memory usage from 0.7945137023925781Mb to 0.7945137023925781Mb
+2026-04-21 18:47:53,741 Nanoget: Gathered all metrics of 52061 reads
+2026-04-21 18:47:53,775 Calculated statistics
+2026-04-21 18:47:53,776 Using sequenced read lengths for plotting.
+2026-04-21 18:47:53,779 NanoPlot:  Valid color #4CB391.
+2026-04-21 18:47:53,779 NanoPlot:  Valid colormap Greens.
+2026-04-21 18:47:53,780 NanoPlot:  Creating length plots for Read length.
+2026-04-21 18:47:53,781 NanoPlot:  Using 52061 reads maximum of 111547bp.
+2026-04-21 18:47:53,902 Chromium init'ed with kwargs {}
+2026-04-21 18:47:53,903 Found chromium path: /home/rnurhayat/miniconda3/lib/python3.13/site-packages/choreographer/cli/browser_exe/chrome-linux64/chrome
+2026-04-21 18:47:53,904 Temp directory created: /tmp/tmp3z_d6dty.
+2026-04-21 18:47:53,905 Opening browser.
+2026-04-21 18:47:53,906 Temp directory created: /tmp/tmp8hjl08w8.
+2026-04-21 18:47:53,986 Temporary directory at: /tmp/tmp8hjl08w8
+2026-04-21 18:47:54,340 Conforming 1 to file:///tmp/tmp3z_d6dty/index.html
+2026-04-21 18:47:54,341 Waiting on all navigates
+2026-04-21 18:47:56,279 All navigates done, putting them all in queue.
+2026-04-21 18:47:56,284 Getting tab from queue (has 1)
+2026-04-21 18:47:56,284 Got 638D
+2026-04-21 18:47:56,284 Processing Weighted_histogram_of_read_lengths.png
+2026-04-21 18:47:56,284 Sending big command for Weighted_histogram_of_read_lengths.png.
+2026-04-21 18:47:56,438 Sent big command for Weighted_histogram_of_read_lengths.png.
+2026-04-21 18:47:56,439 Reloading tab 638D before return.
+2026-04-21 18:47:56,542 Putting tab 638D back (queue size: 0).
+2026-04-21 18:47:56,542 Waiting for all cleanups to finish.
+2026-04-21 18:47:56,542 Exiting Kaleido
+2026-04-21 18:47:56,542 Closing browser.
+2026-04-21 18:47:56,544 Closing browser.
+2026-04-21 18:47:56,544 TemporaryDirectory.cleanup() worked.
+2026-04-21 18:47:56,544 shutil.rmtree worked.
+2026-04-21 18:47:56,544 Cancelling tasks.
+2026-04-21 18:47:56,544 Exiting Kaleido/Choreo
+2026-04-21 18:47:56,716 TemporaryDirectory.cleanup() worked.
+2026-04-21 18:47:56,716 shutil.rmtree worked.
+2026-04-21 18:47:56,716 TemporaryDirectory.cleanup() worked.
+2026-04-21 18:47:56,716 shutil.rmtree worked.
+2026-04-21 18:47:56,717 Cancelling tasks.
+2026-04-21 18:47:56,717 Exiting Kaleido/Choreo
+2026-04-21 18:47:56,719 Could not set DPI metadata for 2_qc_results/WeightedHistogramReadlength.png: No module named 'PIL'
+2026-04-21 18:47:56,719 Saved 2_qc_results/WeightedHistogramReadlength.png as png (dpi=300)
+2026-04-21 18:47:56,754 Chromium init'ed with kwargs {}
+2026-04-21 18:47:56,755 Found chromium path: /home/rnurhayat/miniconda3/lib/python3.13/site-packages/choreographer/cli/browser_exe/chrome-linux64/chrome
+2026-04-21 18:47:56,755 Temp directory created: /tmp/tmp3mbjpuw6.
+2026-04-21 18:47:56,755 Opening browser.
+2026-04-21 18:47:56,756 Temp directory created: /tmp/tmpw18o4f7b.
+2026-04-21 18:47:56,777 Temporary directory at: /tmp/tmpw18o4f7b
+2026-04-21 18:47:57,008 Conforming 1 to file:///tmp/tmp3mbjpuw6/index.html
+2026-04-21 18:47:57,009 Waiting on all navigates
+2026-04-21 18:47:58,373 All navigates done, putting them all in queue.
+2026-04-21 18:47:58,374 Getting tab from queue (has 1)
+2026-04-21 18:47:58,374 Got D1EE
+2026-04-21 18:47:58,374 Processing Weighted_histogram_of_read_lengths_after_log_transformation.png
+2026-04-21 18:47:58,374 Sending big command for Weighted_histogram_of_read_lengths_after_log_transformation.png.
+2026-04-21 18:47:58,503 Sent big command for Weighted_histogram_of_read_lengths_after_log_transformation.png.
+2026-04-21 18:47:58,504 Reloading tab D1EE before return.
+2026-04-21 18:47:58,598 Putting tab D1EE back (queue size: 0).
+2026-04-21 18:47:58,598 Waiting for all cleanups to finish.
+2026-04-21 18:47:58,598 Exiting Kaleido
+2026-04-21 18:47:58,598 Closing browser.
+2026-04-21 18:47:58,599 Closing browser.
+2026-04-21 18:47:58,599 TemporaryDirectory.cleanup() worked.
+2026-04-21 18:47:58,599 shutil.rmtree worked.
+2026-04-21 18:47:58,599 Cancelling tasks.
+2026-04-21 18:47:58,599 Exiting Kaleido/Choreo
+2026-04-21 18:47:58,723 TemporaryDirectory.cleanup() worked.
+2026-04-21 18:47:58,723 shutil.rmtree worked.
+2026-04-21 18:47:58,723 TemporaryDirectory.cleanup() worked.
+2026-04-21 18:47:58,723 shutil.rmtree worked.
+2026-04-21 18:47:58,723 Cancelling tasks.
+2026-04-21 18:47:58,724 Exiting Kaleido/Choreo
+2026-04-21 18:47:58,725 Could not set DPI metadata for 2_qc_results/WeightedLogTransformed_HistogramReadlength.png: No module named 'PIL'
+2026-04-21 18:47:58,725 Saved 2_qc_results/WeightedLogTransformed_HistogramReadlength.png as png (dpi=300)
+2026-04-21 18:47:58,728 TemporaryDirectory.cleanup() worked.
+2026-04-21 18:47:58,728 shutil.rmtree worked.
+2026-04-21 18:47:58,744 Chromium init'ed with kwargs {}
+2026-04-21 18:47:58,744 Found chromium path: /home/rnurhayat/miniconda3/lib/python3.13/site-packages/choreographer/cli/browser_exe/chrome-linux64/chrome
+2026-04-21 18:47:58,745 Temp directory created: /tmp/tmp0sww6dxm.
+2026-04-21 18:47:58,745 Opening browser.
+2026-04-21 18:47:58,746 Temp directory created: /tmp/tmpa92orxue.
+2026-04-21 18:47:58,766 Temporary directory at: /tmp/tmpa92orxue
+2026-04-21 18:47:58,967 Conforming 1 to file:///tmp/tmp0sww6dxm/index.html
+2026-04-21 18:47:58,967 Waiting on all navigates
+2026-04-21 18:48:00,186 All navigates done, putting them all in queue.
+2026-04-21 18:48:00,187 Getting tab from queue (has 1)
+2026-04-21 18:48:00,187 Got 19F4
+2026-04-21 18:48:00,187 Processing Non_weighted_histogram_of_read_lengths.png
+2026-04-21 18:48:00,187 Sending big command for Non_weighted_histogram_of_read_lengths.png.
+2026-04-21 18:48:00,321 Sent big command for Non_weighted_histogram_of_read_lengths.png.
+2026-04-21 18:48:00,322 Reloading tab 19F4 before return.
+2026-04-21 18:48:00,411 Putting tab 19F4 back (queue size: 0).
+2026-04-21 18:48:00,411 Waiting for all cleanups to finish.
+2026-04-21 18:48:00,411 Exiting Kaleido
+2026-04-21 18:48:00,411 Closing browser.
+2026-04-21 18:48:00,412 Closing browser.
+2026-04-21 18:48:00,413 TemporaryDirectory.cleanup() worked.
+2026-04-21 18:48:00,413 shutil.rmtree worked.
+2026-04-21 18:48:00,413 Cancelling tasks.
+2026-04-21 18:48:00,413 Exiting Kaleido/Choreo
+2026-04-21 18:48:00,533 TemporaryDirectory.cleanup() worked.
+2026-04-21 18:48:00,533 shutil.rmtree worked.
+2026-04-21 18:48:00,533 TemporaryDirectory.cleanup() worked.
+2026-04-21 18:48:00,534 shutil.rmtree worked.
+2026-04-21 18:48:00,534 Cancelling tasks.
+2026-04-21 18:48:00,534 Exiting Kaleido/Choreo
+2026-04-21 18:48:00,536 Could not set DPI metadata for 2_qc_results/Non_weightedHistogramReadlength.png: No module named 'PIL'
+2026-04-21 18:48:00,536 Saved 2_qc_results/Non_weightedHistogramReadlength.png as png (dpi=300)
+2026-04-21 18:48:00,556 Chromium init'ed with kwargs {}
+2026-04-21 18:48:00,556 Found chromium path: /home/rnurhayat/miniconda3/lib/python3.13/site-packages/choreographer/cli/browser_exe/chrome-linux64/chrome
+2026-04-21 18:48:00,556 Temp directory created: /tmp/tmpsr3zv_5s.
+2026-04-21 18:48:00,557 Opening browser.
+2026-04-21 18:48:00,557 Temp directory created: /tmp/tmp8hjm23yj.
+2026-04-21 18:48:00,572 Temporary directory at: /tmp/tmp8hjm23yj
+2026-04-21 18:48:00,745 TemporaryDirectory.cleanup() worked.
+2026-04-21 18:48:00,745 shutil.rmtree worked.
+2026-04-21 18:48:00,778 Conforming 1 to file:///tmp/tmpsr3zv_5s/index.html
+2026-04-21 18:48:00,778 Waiting on all navigates
+2026-04-21 18:48:02,084 All navigates done, putting them all in queue.
+2026-04-21 18:48:02,084 Getting tab from queue (has 1)
+2026-04-21 18:48:02,084 Got 95B6
+2026-04-21 18:48:02,084 Processing Non_weighted_histogram_of_read_lengths_after_log_transformation.png
+2026-04-21 18:48:02,085 Sending big command for Non_weighted_histogram_of_read_lengths_after_log_transformation.png.
+2026-04-21 18:48:02,219 Sent big command for Non_weighted_histogram_of_read_lengths_after_log_transformation.png.
+2026-04-21 18:48:02,220 Reloading tab 95B6 before return.
+2026-04-21 18:48:02,324 Putting tab 95B6 back (queue size: 0).
+2026-04-21 18:48:02,324 Waiting for all cleanups to finish.
+2026-04-21 18:48:02,324 Exiting Kaleido
+2026-04-21 18:48:02,324 Closing browser.
+2026-04-21 18:48:02,325 Closing browser.
+2026-04-21 18:48:02,325 TemporaryDirectory.cleanup() worked.
+2026-04-21 18:48:02,325 shutil.rmtree worked.
+2026-04-21 18:48:02,325 Cancelling tasks.
+2026-04-21 18:48:02,325 Exiting Kaleido/Choreo
+2026-04-21 18:48:02,394 TemporaryDirectory.cleanup() worked.
+2026-04-21 18:48:02,394 shutil.rmtree worked.
+2026-04-21 18:48:02,394 TemporaryDirectory.cleanup() worked.
+2026-04-21 18:48:02,394 shutil.rmtree worked.
+2026-04-21 18:48:02,394 Cancelling tasks.
+2026-04-21 18:48:02,395 Exiting Kaleido/Choreo
+2026-04-21 18:48:02,395 Could not set DPI metadata for 2_qc_results/Non_weightedLogTransformed_HistogramReadlength.png: No module named 'PIL'
+2026-04-21 18:48:02,395 Saved 2_qc_results/Non_weightedLogTransformed_HistogramReadlength.png as png (dpi=300)
+2026-04-21 18:48:02,395 NanoPlot: Creating yield by minimal length plot for Read length.
+2026-04-21 18:48:02,424 TemporaryDirectory.cleanup() worked.
+2026-04-21 18:48:02,425 shutil.rmtree worked.
+2026-04-21 18:48:02,425 TemporaryDirectory.cleanup() worked.
+2026-04-21 18:48:02,425 shutil.rmtree worked.
+2026-04-21 18:48:02,638 Chromium init'ed with kwargs {}
+2026-04-21 18:48:02,638 Found chromium path: /home/rnurhayat/miniconda3/lib/python3.13/site-packages/choreographer/cli/browser_exe/chrome-linux64/chrome
+2026-04-21 18:48:02,639 Temp directory created: /tmp/tmp0y2pt_i9.
+2026-04-21 18:48:02,639 Opening browser.
+2026-04-21 18:48:02,640 Temp directory created: /tmp/tmpb1en3jwg.
+2026-04-21 18:48:02,654 Temporary directory at: /tmp/tmpb1en3jwg
+2026-04-21 18:48:02,858 Conforming 1 to file:///tmp/tmp0y2pt_i9/index.html
+2026-04-21 18:48:02,858 Waiting on all navigates
+2026-04-21 18:48:04,339 All navigates done, putting them all in queue.
+2026-04-21 18:48:04,340 Getting tab from queue (has 1)
+2026-04-21 18:48:04,340 Got 78F5
+2026-04-21 18:48:04,340 Processing Yield_by_length.png
+2026-04-21 18:48:04,340 Sending big command for Yield_by_length.png.
+2026-04-21 18:48:06,085 Sent big command for Yield_by_length.png.
+2026-04-21 18:48:06,086 Reloading tab 78F5 before return.
+2026-04-21 18:48:06,260 Putting tab 78F5 back (queue size: 0).
+2026-04-21 18:48:06,260 Waiting for all cleanups to finish.
+2026-04-21 18:48:06,260 Exiting Kaleido
+2026-04-21 18:48:06,260 Closing browser.
+2026-04-21 18:48:06,262 Closing browser.
+2026-04-21 18:48:06,262 TemporaryDirectory.cleanup() worked.
+2026-04-21 18:48:06,262 shutil.rmtree worked.
+2026-04-21 18:48:06,263 Cancelling tasks.
+2026-04-21 18:48:06,263 Exiting Kaleido/Choreo
+2026-04-21 18:48:06,386 TemporaryDirectory.cleanup() worked.
+2026-04-21 18:48:06,387 shutil.rmtree worked.
+2026-04-21 18:48:06,387 TemporaryDirectory.cleanup() worked.
+2026-04-21 18:48:06,387 shutil.rmtree worked.
+2026-04-21 18:48:06,387 Cancelling tasks.
+2026-04-21 18:48:06,387 Exiting Kaleido/Choreo
+2026-04-21 18:48:06,388 Could not set DPI metadata for 2_qc_results/Yield_By_Length.png: No module named 'PIL'
+2026-04-21 18:48:06,388 Saved 2_qc_results/Yield_By_Length.png as png (dpi=300)
+2026-04-21 18:48:06,389 Created length plots
+2026-04-21 18:48:06,390 NanoPlot: Creating Read lengths vs Average read quality plots using 52061 reads.
+2026-04-21 18:48:06,459 TemporaryDirectory.cleanup() worked.
+2026-04-21 18:48:06,459 shutil.rmtree worked.
+2026-04-21 18:48:06,484 Chromium init'ed with kwargs {}
+2026-04-21 18:48:06,484 Found chromium path: /home/rnurhayat/miniconda3/lib/python3.13/site-packages/choreographer/cli/browser_exe/chrome-linux64/chrome
+2026-04-21 18:48:06,485 Temp directory created: /tmp/tmpw4d84i_f.
+2026-04-21 18:48:06,485 Opening browser.
+2026-04-21 18:48:06,486 Temp directory created: /tmp/tmp6osq_5pv.
+2026-04-21 18:48:06,500 Temporary directory at: /tmp/tmp6osq_5pv
+2026-04-21 18:48:06,720 Conforming 1 to file:///tmp/tmpw4d84i_f/index.html
+2026-04-21 18:48:06,720 Waiting on all navigates
+2026-04-21 18:48:08,069 All navigates done, putting them all in queue.
+2026-04-21 18:48:08,070 Getting tab from queue (has 1)
+2026-04-21 18:48:08,070 Got BC20
+2026-04-21 18:48:08,071 Processing Read_lengths_vs_Average_read_quality_plot_using_dots.png
+2026-04-21 18:48:08,071 Sending big command for Read_lengths_vs_Average_read_quality_plot_using_dots.png.
+2026-04-21 18:48:09,385 Sent big command for Read_lengths_vs_Average_read_quality_plot_using_dots.png.
+2026-04-21 18:48:09,387 Reloading tab BC20 before return.
+2026-04-21 18:48:09,516 Putting tab BC20 back (queue size: 0).
+2026-04-21 18:48:09,516 Waiting for all cleanups to finish.
+2026-04-21 18:48:09,516 Exiting Kaleido
+2026-04-21 18:48:09,516 Closing browser.
+2026-04-21 18:48:09,518 Closing browser.
+2026-04-21 18:48:09,519 TemporaryDirectory.cleanup() worked.
+2026-04-21 18:48:09,519 shutil.rmtree worked.
+2026-04-21 18:48:09,519 Cancelling tasks.
+2026-04-21 18:48:09,519 Exiting Kaleido/Choreo
+2026-04-21 18:48:09,638 TemporaryDirectory.cleanup() worked.
+2026-04-21 18:48:09,638 shutil.rmtree worked.
+2026-04-21 18:48:09,639 TemporaryDirectory.cleanup() worked.
+2026-04-21 18:48:09,639 shutil.rmtree worked.
+2026-04-21 18:48:09,639 Cancelling tasks.
+2026-04-21 18:48:09,639 Exiting Kaleido/Choreo
+2026-04-21 18:48:09,642 Could not set DPI metadata for 2_qc_results/LengthvsQualityScatterPlot_dot.png: No module named 'PIL'
+2026-04-21 18:48:09,642 Saved 2_qc_results/LengthvsQualityScatterPlot_dot.png as png (dpi=300)
+2026-04-21 18:48:09,642 Created LengthvsQual plot
+2026-04-21 18:48:09,642 Writing html report.
+2026-04-21 18:48:09,661 Finished!
+2026-04-21 18:48:09,714 TemporaryDirectory.cleanup() worked.
+2026-04-21 18:48:09,714 shutil.rmtree worked.
