@@ -1,26 +1,31 @@
-# Sarkom Metilasyon Sınıflandırma: PoC Analiz Hattı 🧬
+# Sarcoma Methylation Classification: Proof-of-Concept Workflow 🧬
 
-Bu depo, düşük kapsamalı (≤1X) Oxford Nanopore (ONT) sWGS verileri üzerinden sarkom alt tiplerinin metilasyon temelli sınıflandırılması projesi için geliştirilmiş "Kavram Kanıtı" (Proof of Concept - PoC) biyoinformatik analiz hattını (pipeline) içermektedir.
+This repository contains a “Proof of Concept” (PoC) bioinformatics analysis pipeline developed for a project aimed at methylation-based classification of sarcoma subtypes using low-coverage (≤1X) Oxford Nanopore (ONT) sWGS data.
 
-## 📌 Proje Özeti
-Klinik veriler (hg38 referanslı) gelmeden önce sistem mimarisini test etmek amacıyla, E. coli Nanopore eğitim veri seti kullanılarak donanımsal ve algoritmik darboğazlar simüle edilmiştir. Proje, ham verinin kalite kontrolünden yapay zeka ile sınıflandırılmasına kadar uçtan uca çalışmaktadır.
+##  Project Summary
+To test the system architecture before clinical data (hg38-referenced) became available, hardware and algorithmic bottlenecks were simulated using an E. coli Nanopore training dataset. The project operates end-to-end, from raw data quality control to AI-based classification.
 
-## ⚙️ Pipeline Adımları
-1. **Pre-Analitik Kalite Kontrol:** `NanoPlot` kullanılarak Q-score ve N50 okuma uzunluğu analizleri.
-2. **Hizalama (Alignment):** `minimap2` (-ax map-ont) ve `samtools` kullanılarak dizilerin referans genoma oturtulması ve BAM formatına dönüşümü.
-3. **Bölge-Temelli Özellik Mühendisliği:** Python (`pysam`, `pandas`) kullanılarak düşük kapsama kaynaklı gürültüyü azaltmak için genomun 500 bp'lik pencerelere (bins) bölünmesi ve metilasyon frekanslarının toplulaştırılması.
-4. **Sınıflandırma (Makine Öğrenimi):** `scikit-learn` üzerinden Random Forest algoritması ile özellik önem (feature importance) çıkarımı ve tahminleme.
+##  Pipeline Steps
+1. **Pre-Analytic Quality Control:** Q-score and N50 read length analyses using `NanoPlot`.
+2. **Alignment:** Aligning sequences to the reference genome and converting them to BAM format using `minimap2` (-ax map-ont) and `samtools`.
+3. **Region-Based Feature Engineering:** Dividing the genome into 500 bp windows (bins) and aggregating methylation frequencies using Python (`pysam`, `pandas`) to reduce noise caused by low coverage.
+4. **Classification (Machine Learning):** Feature importance analysis and prediction using the Random Forest algorithm via `scikit-learn`.
 
-## 🛠️ Kullanılan Teknolojiler
+##  Technologies Used
 * **Bash Scripting / Linux (Ubuntu)**
-* **Biyoinformatik Araçlar:** Minimap2, Samtools, NanoPlot
+* **Bioinformatics Tools:** Minimap2, Samtools, NanoPlot
 * **Python:** Pysam, Pandas, Scikit-learn, Numpy
 
-## 🚀 Kurulum ve Kullanım
-Bu depodaki kodları kendi ortamınızda çalıştırmak için:
+##  Installation and Usage
+The code in this repository
+
+
+##  Installation and Usage
+To run the code in this repository on your own machine:
 ```bash
-# Depoyu klonlayın
+# Clone the repository
 git clone [https://github.com/rabianurhayat/sarkom-metilasyon-poc.git](https://github.com/kullanici_adiniz/sarkom-metilasyon-poc.git)
 
-# Gerekli Python kütüphanelerini kurun
+# Install the required Python libraries
 pip install -r requirements.txt
+
