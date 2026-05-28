@@ -1,4 +1,4 @@
-# Sarcoma Methylation Classification: Proof-of-Concept Workflow 🧬
+# Sarcoma Methylation Classification: Proof-of-Concept Workflow 
 
 This repository contains a “Proof of Concept” (PoC) bioinformatics analysis pipeline developed for a project aimed at methylation-based classification of sarcoma subtypes using low-coverage (≤1X) Oxford Nanopore (ONT) sWGS data.
 
