@@ -24,7 +24,7 @@ The code in this repository
 To run the code in this repository on your own machine:
 ```bash
 # Clone the repository
-git clone [https://github.com/rabianurhayat/sarkom-metilasyon-poc.git](https://github.com/kullanici_adiniz/sarkom-metilasyon-poc.git)
+git clone [https://github.com/rabianurhayat/sarkom-metilasyon-poc.git](https://github.com/your_username/sarkom-metilasyon-poc.git)
 
 # Install the required Python libraries
 pip install -r requirements.txt
